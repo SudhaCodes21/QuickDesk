@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "Technical Support",
+    "description": "Technical issues and troubleshooting",
+    "color": "#3B82F6",
+    "createdAt": "2025-08-02T06:21:55.305Z"
+  },
+  {
+    "id": "2",
+    "name": "Account Issues",
+    "description": "Account-related problems and questions",
+    "color": "#10B981",
+    "createdAt": "2025-08-02T06:21:55.305Z"
+  },
+  {
+    "id": "3",
+    "name": "Billing",
+    "description": "Billing and payment inquiries",
+    "color": "#F59E0B",
+    "createdAt": "2025-08-02T06:21:55.305Z"
+  },
+  {
+    "id": "4",
+    "name": "Feature Request",
+    "description": "Suggestions for new features",
+    "color": "#8B5CF6",
+    "createdAt": "2025-08-02T06:21:55.305Z"
+  }
+]

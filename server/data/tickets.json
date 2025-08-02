@@ -1,0 +1,40 @@
+[
+  {
+    "subject": "not working",
+    "description": "Machine is not working",
+    "category": "3",
+    "priority": "medium",
+    "status": "closed",
+    "userId": "1754120501687",
+    "attachments": [
+      "attachments-1754122891169-471035641.jpg"
+    ],
+    "votes": {
+      "upvotes": [],
+      "downvotes": []
+    },
+    "id": "1754122891181",
+    "createdAt": "2025-08-02T08:21:31.181Z",
+    "updatedAt": "2025-08-02T10:16:52.989Z"
+  },
+  {
+    "subject": "Issue",
+    "description": "Issue",
+    "category": "1",
+    "priority": "urgent",
+    "status": "open",
+    "userId": "1754120501687",
+    "attachments": [
+      "attachments-1754120624972-685023044.jpg"
+    ],
+    "votes": {
+      "upvotes": [
+        "1754120501687"
+      ],
+      "downvotes": []
+    },
+    "id": "1754120624989",
+    "createdAt": "2025-08-02T07:43:44.989Z",
+    "updatedAt": "2025-08-02T08:10:02.834Z"
+  }
+]

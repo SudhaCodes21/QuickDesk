@@ -1,0 +1,44 @@
+[
+  {
+    "email": "krakesh82023@gmail.com",
+    "password": "$2a$10$ipzQSu2oSOgg/MxSsiMXIeehngm8u1RtUuwjVzyBZ2UJaryUE7ZdG",
+    "firstName": "Manvesh",
+    "lastName": "Kumar",
+    "role": "user",
+    "notificationPreferences": {
+      "email": true,
+      "push": true
+    },
+    "id": "1754120501687",
+    "createdAt": "2025-08-02T07:41:41.687Z",
+    "updatedAt": "2025-08-02T07:41:41.687Z"
+  },
+  {
+    "email": "admin@quickdesk.com",
+    "password": "$2b$10$Nb48NyLvyZ/gYfJ6FlvtCei87c5cMjqmffzWRXso0r.6fhg0pCWWq",
+    "firstName": "Demo",
+    "lastName": "Admin",
+    "role": "admin",
+    "notificationPreferences": {
+      "email": true,
+      "push": true
+    },
+    "id": "demo-admin-001",
+    "createdAt": "2025-08-02T07:41:41.687Z",
+    "updatedAt": "2025-08-02T07:41:41.687Z"
+  },
+  {
+    "email": "agent@quickdesk.com",
+    "password": "$2b$10$xB1RthO4FFg24WTqBBMa8.nIQhGmP9xJOrPBSEQE8LnrFTTHZ0ezG",
+    "firstName": "Demo",
+    "lastName": "Agent",
+    "role": "agent",
+    "notificationPreferences": {
+      "email": true,
+      "push": true
+    },
+    "id": "demo-agent-001",
+    "createdAt": "2025-08-02T07:41:41.687Z",
+    "updatedAt": "2025-08-02T07:41:41.687Z"
+  }
+]
